@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Downloaded model weights (re-fetch via scripts/download_models.py)
+models/*.pt
+models/*.onnx
+models/*.engine
+models/*.torchscript
+
+# Input videos and generated outputs
+input/*.mp4
+input/*.avi
+input/*.mov
+input/*.mkv
+output/*
+!output/.gitkeep
+!input/.gitkeep
+!models/.gitkeep
+
+# Logs and IDE files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
